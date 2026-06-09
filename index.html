@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play with a Rectangle</title>
+    <style>
+        h2 {
+            text-align: center;
+            color: #7adf1b;
+            text-shadow: 2px 2px 4px #000000;
+            text-decoration: underline;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .rectangle {
+            border: 2px solid #7adf1b;
+            width: 200px;
+            height: 100px;
+            margin: 20px auto;
+            background-color: #0974cc;
+        }
+
+        .button {
+            background-color: #7adf1b;
+            color: rgb(231, 17, 213);
+            border: 5px solid #e2e606;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Make changes to a rectangle</h2>
+    <div class="rectangle"></div>
+    <div class="button">
+        <button onclick="changeToCircle()">Change to Circle</button>
+        <button onclick="changeToRectangle()">Change to Rectangle</button>
+        <button onclick="hideRectangle()">Hide Rectangle</button>
+        <button onclick="showRectangle()">Show Rectangle</button>
+    </div>
+
+
+    <script>
+
+        let div = document.querySelector('.rectangle');
+        function changeToCircle() {
+            div.style.borderRadius = '50%';
+        }
+
+        function hideRectangle() {
+            div.style.display = 'none';
+        }
+
+        function showRectangle() {
+            div.style.display = 'block';
+        }
+
+        function changeToRectangle() {
+            div.style.borderRadius = '0';
+        }
+
+        div.onmouseenter = function() {
+            div.style.background = '#e2e606';
+        };
+
+        div.onmouseleave = function() {
+            div.style.background = 'transparent';
+        };
+    </script>
+
+</body>
+
+</html>
